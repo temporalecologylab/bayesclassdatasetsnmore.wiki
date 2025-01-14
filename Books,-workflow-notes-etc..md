@@ -12,7 +12,6 @@
 
 [Data Analysis Using Regression and Multilevel/Hierarchical Models](http://www.stat.columbia.edu/~gelman/arm/) (with links to new volumes)
 
-[Ecology in Stan](http://stanecology.github.io/ )
 
 ### Articles that use Stan
 * By a former student in the (longer class): https://onlinelibrary.wiley.com/doi/ full/10.1111/ele.70037 and code https://zenodo.org/records/14188532
