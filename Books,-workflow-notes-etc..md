@@ -12,7 +12,8 @@
 
 
 ### Articles that use Stan
-_Totally in development list ..._
+_Very much in development list ..._
+
 By a former student in the (longer class): https://onlinelibrary.wiley.com/doi/ full/10.1111/ele.70037 and code https://zenodo.org/records/14188532
 
 ### Workflows
