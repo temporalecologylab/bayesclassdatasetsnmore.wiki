@@ -30,3 +30,4 @@ See also [SWC's Best Practices for Writing R Code](http://swcarpentry.github.io/
 I don't much care if you use chatGPT or similar to help you code, but you need to write intelligible code and _I strongly suggest_ you use [unit testing](https://www.geeksforgeeks.org/unit-testing-in-r-programming/) or some other method to make sure your code does what you think it does. 
 
 **Highly recommended:** This SWC (Software Carpentry) [overview of debugging](https://swcarpentry.github.io/python-novice-inflammation/11-debugging/index.html) is technically for Python, but has very little Python and code and generally applies to R.
+
