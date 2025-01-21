@@ -60,4 +60,4 @@ Some good links that Lizzie has picked up along the way ...
 
 [Good post on least squares versus Bayesian linear regression](https://towardsdatascience.com/introduction-to-bayesian-linear-regression-e66e60791ea7)
 
-[Comparing partial pooling, no pooling and other models with shrinkage plots etc.](https://www.tjmahr.com/plotting-partial-pooling-in-mixed-effects-models/)
+[Comparing partial pooling, no pooling and other models with shrinkage plots etc.](https://www.tjmahr.com/plotting-partial-pooling-in-mixed-effects-models/) and related plots with animation [here](https://m-clark.github.io/posts/2019-05-14-shrinkage-in-mixed-models/)
