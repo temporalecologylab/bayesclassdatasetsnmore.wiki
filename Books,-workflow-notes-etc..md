@@ -10,6 +10,8 @@
 
 [Data Analysis Using Regression and Multilevel/Hierarchical Models](http://www.stat.columbia.edu/~gelman/arm/) (with links to new volumes)
 
+## Nice pictures explaining normal distribution
+[Includes multi-level models and NCP](https://github.com/temporalecologylab/bayesforeverornot/blob/master/Projects/Faith/NormalDistributions.png)
 
 ### Articles that use Stan
 _Very much in development list ..._
