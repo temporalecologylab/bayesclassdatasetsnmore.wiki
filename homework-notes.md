@@ -1,4 +1,6 @@
-If you submitted homework you should have received comments from me. Some things applied to many people so I just put them here.
+If you submitted homework you should have received comments from me!
+
+Some things applied to many people so I just put them here.
 
 * Mike Betancourt also has diagnostics (you need to download his R script then source it to get the functions): https://github.com/betanalpha/mcmc_diagnostics/blob/main/rstan/rstan_demo.pdf
 * Don't put whiskers on your uncertainty (error) bars because it draws the reader's attention to the EDGE of your data and statistically, that's the most unlikely value, so [don't do it](https://statmodeling.stat.columbia.edu/2011/07/26/any-good-articles-on-the-use-of-error-bars/) 
