@@ -9,3 +9,5 @@ Some things applied to many people so I just put them here.
 *  Stan has updated and some of my code no longer will run because `int[] y `should become `array[] int y`
 
 For your homework, I graded on how much you got done and how well you did, while trying to scale for your skill level when you arrived at the class. This means you'll see comments that are tips or suggestions that likely did not impact your grade (for example, comments on how to improve your plotting or check your parameter values better generally did not cost you any points against your grade).
+
+_I could generally not review everyone's code to the level of catching bugs or issues. If you had a concern/question about a way you coded something or output that you got, please tell me and I can take another look.  _
