@@ -7,7 +7,7 @@ Papers and repos:
 * Another multispecies abundance model in Stan in [Space-for-time substitutions exaggerate urban bird–habitat ecological relationships](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2656.14194), see https://doi.dorg/10.17605/OSF.IO/KP2SR, with a README and the model is described in the paper
 * This repo has abundance models in Stan for non-linear responses to environment (elevation): https://github.com/hneyster/mtnbirdnet (paper under review as of April 2025)
 
-See also: Stan code in repo under: analyses/misc/occupancy
+See also: Stan code in this repo under: analyses/misc/occupancy
 
 Helpful resources:
 
