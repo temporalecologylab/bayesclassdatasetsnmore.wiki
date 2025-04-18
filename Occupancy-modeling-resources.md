@@ -2,7 +2,7 @@ People in my course often want to learn Bayesian approaches to do occupancy and 
 
 Papers and repos:
 * Occupancy modeling: [Habitat Restorations in an Urban Landscape Rapidly Assemble Diverse Pollinator Communities That Persist](https://onlinelibrary.wiley.com/doi/full/10.1111/ele.70037)
-* Occupancy modeling:[Urban landscapes with more natural greenspace support higher pollinator diversity](https://esajournals.onlinelibrary.wiley.com/doi/abs/10.1002/eap.70005)
+* Occupancy modeling: [Urban landscapes with more natural greenspace support higher pollinator diversity](https://esajournals.onlinelibrary.wiley.com/doi/abs/10.1002/eap.70005)
 * Multispecies abundance model in Stan in [Functional traits and metacommunity theory reveal that habitat filtering and competition maintain bird diversity in a human shared landscape](https://onlinelibrary.wiley.com/doi/full/10.1111/ecog.06240) See REPO: https://doi.org/10.17605/OSF.IO/G2DA8. There's a README with the metadata, and the model is described in the paper
 * Another multispecies abundance model in Stan in [Space-for-time substitutions exaggerate urban bird–habitat ecological relationships](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2656.14194), see https://doi.dorg/10.17605/OSF.IO/KP2SR, with a README and the model is described in the paper
 * This repo has abundance models in Stan for non-linear responses to environment (elevation): https://github.com/hneyster/mtnbirdnet (paper under review as of April 2025)
