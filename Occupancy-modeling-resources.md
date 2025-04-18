@@ -13,7 +13,7 @@ Helpful resources:
 
 * Max Joseph's guide to marginalization, which I think is especially useful for folks moving from JAGS to Stan, but I also found it really helpful: https://mbjoseph.github.io/posts/2020-04-28-a-step-by-step-guide-to-marginalizing-over-discrete-parameters-for-ecologists-using-stan/
 
-* Not for Stan, but Kery and Schaub's book gave me a really good intro to Bayesian modeling for populations (Kery, M., & Schaub, M. (2011). Bayesian population analysis using WinBUGS: a hierarchical perspective. Academic Press. https://www.ebook.de/de/product/15567650/marc_kery_michael_schaub_bayesian_population_analysis_using_winbugs_a_hierarchical_perspective.html)
+* Not for Stan, but Kery and Schaub's book gives a good intro to Bayesian modeling for populations (Kery, M., & Schaub, M. (2011). Bayesian population analysis using WinBUGS: a hierarchical perspective. Academic Press. https://www.ebook.de/de/product/15567650/marc_kery_michael_schaub_bayesian_population_analysis_using_winbugs_a_hierarchical_perspective.html)
 
 * Multiple people recommended (not for Stan) Kery and Royle's books to understand advanced occupancy models ("hierarchical modeling in ecology" and especilly book 2) : https://www.mbr-pwrc.usgs.gov/pubanalysis/keryroylebook/
 
